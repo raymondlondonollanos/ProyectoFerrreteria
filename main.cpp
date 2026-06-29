@@ -26,6 +26,7 @@ int main()
 
 	short numo{};
 
+	//iterador utilizando it, es mejor usar auto
 	for (auto it = num; *it != '\0'; ++it)
 	{
 		std::cout << "iterado char[" << numo << "] : " << *it << "\n";
